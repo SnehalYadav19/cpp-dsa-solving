@@ -345,11 +345,65 @@ void explainMap()
 		// erase , swap , size are same as above
 }
 
-	void explain_multimap() {
-		//everything same as map only it stores multiple duplicate keys in sorted order
-		// only map[key] cannot be used here
-	}
+void explain_multimap()
+{
+	// everything same as map only it stores multiple duplicate keys in sorted order
+	//  only map[key] cannot be used here
+}
 
-	void explain_UnorderedMap() {
-		//same as set and unordered_set diffrence
-	}
+void explain_UnorderedMap()
+{
+	// same as set and unordered_set diffrence
+}
+
+//---------------Shorting in assending and Desending ----------------------------------------
+
+bool comp (pair <int int> p1 , pair <int,int> p2) {
+	if (p1.second<p2.second) return true;
+	if (p1.second>p2.second) return false;
+	//they are same
+
+	if(p1.first > p2.first) return true;
+	return false;
+}
+
+void explain_extra {
+
+sort(a , a+n);
+sort(v.begin() , v.end());
+
+sort(a+2 , a+4);
+sort ( a , a+n ,greater<int>);
+
+pair <int , int> a[] = {{1,2} ,{2,2},{4,5}};
+
+
+//sort it according to second element 
+// if second elem is same then sort it according to first elem but in descending order.
+
+sort ( a ,a+n ,comp);
+
+//{{4,1} , {4,2} , {2,1}};
+
+
+int num = 7;
+int cnt =_builtin_popcount();
+
+int  long num = 1234567890;
+int cnt =_builtin_popcountll();
+
+string s ='123';
+sort(s.begin() , s.end());
+
+do{
+	cout<< s << endl;
+
+}while next_permutation(s.begin() , s.end());
+
+int maxi = *max_element(a,a+n);
+
+
+}
+
+-----------------------------------Complete Stl------------------------------------------------------------
+
