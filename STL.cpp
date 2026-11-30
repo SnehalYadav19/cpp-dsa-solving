@@ -3,9 +3,7 @@
 #include <string.h>
 using namespace std;
 
-    int sum (int a , int b) {
-        return a +b;
-    }
+// Standard Template Library (STL)
 
 void print()
 {
