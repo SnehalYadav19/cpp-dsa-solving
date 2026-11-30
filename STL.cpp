@@ -302,6 +302,8 @@ void explainUSet() {
 
 void explainMap() {
 
+	//map stores unique keys in sorted order.
+
     map<int, int> mpp;
 
     map<int, pair<int, int>> mpp;
@@ -328,3 +330,22 @@ void explainMap() {
 
     cout << mpp[1];
     cout << mpp[5];
+
+	auto it = map.find(3); //it access the iterator
+	cout << *(it).second;  //*it access the the pairs and .second access the value of second 
+
+	auto it = map.find(5);
+
+	//This is the syntax
+	auto it =map.upper_bound(3);
+	auto it =map.lower_bound(2);
+
+	//erase , swap , size are same as above
+}
+
+	void explain_multimap() {
+		//everything same as map only it stores multiple duplicate keys in sorted order
+		// only map[key] cannot be used here
+	}
+
+	void ex
