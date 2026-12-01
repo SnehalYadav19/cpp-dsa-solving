@@ -57,7 +57,24 @@ void divisiors(int n) {
         if(n % i == 0) {
             cout<<i<<" ";
         }
-    }return;
+    }return;  //its time complexity is O(n) and space complexity is O(1).So in order to reduce the time complexity we can use the following approach.
+}
+
+void divisiors2(int n) {
+   vector<int> ls;
+    for(int i = 1; i <= sqrt(n); i++) {
+        if(n % i == 0) {
+            ls.push_back(i);
+            if(i != n / i) {
+                ls.push_back(n / i);
+            }
+        }
+    }
+    sort(ls.begin(), ls.end());
+    for(int divisor : ls) {
+        cout<<divisor<<" ";
+    }
+    return; //its time complexity is O(sqrt(n)) and space complexity is O(1).
 }
 
 int main() {
@@ -65,6 +82,6 @@ int main() {
     cout<<"enter the no of digits: ";
     cin>>n;
     cout<<"divisiors of "<<n<<" are: ";
-    divisiors(n);
+    divisiors2(n);
     return 0;
 }
