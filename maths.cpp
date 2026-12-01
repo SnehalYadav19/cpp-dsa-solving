@@ -52,16 +52,19 @@ int armstrong(int n) {
     return 0;
 }
  
+void divisiors(int n) {
+    for(int i = 1; i <= n; i++) {
+        if(n % i == 0) {
+            cout<<i<<" ";
+        }
+    }return;
+}
+
 int main() {
     int n;
     cout<<"enter the no of digits: ";
     cin>>n;
-    int result3 = armstrong(n);
-    if(result3 == 1) {
-        cout<<"the number is armstrong"<<endl;
-    }
-    else {
-        cout<<"the number is not armstrong"<<endl;
-    }
+    cout<<"divisiors of "<<n<<" are: ";
+    divisiors(n);
     return 0;
 }
