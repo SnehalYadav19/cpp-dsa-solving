@@ -18,11 +18,22 @@ int ques1ii (int n) {
     return count;
 }
 
+int rev (int n) {
+   int rev = 0;
+    while(n>0) {
+        int digits = n % 10;
+        n = n / 10;
+        rev = (rev * 10 + digits);
+    }
+    return rev;
+
+}
+ 
 int main() {
     int n;
     cout<<"enter the no of digits: ";
     cin>>n;
-    int result2 = ques1ii(n);
-    cout<<"the no of digits is: "<<result2<<endl;
+    int result3 = rev(n);
+    cout<<"the reversed number is: "<<result3<<endl;
     return 0;
 }
