@@ -13,6 +13,9 @@ int ques1(int n) {
     return count;
 }
 
+int ques1ii (int n) {
+    int count = (int) (log10(n) + 1);
+    return count;
 }
 
 int main() {
