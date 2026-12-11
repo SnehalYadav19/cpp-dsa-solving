@@ -25,12 +25,24 @@ void printnum(int i , int n) {
 
 } 
 
+//To print linearly form n -1 
+
+void printnum2(int i , int n) 
+{
+    if(i<1) {
+        return;
+    }
+    cout<<i<<endl;
+    printnum2(i-1,n);
+}
+
 int main(){
 int n;
-cout<< "Enter the value of n - "<<endl;
+cout<< "Enter the value of n - ";
 cin >> n;
 // printName(1, n);
-printnum(1,n);
+// printnum(1,n);
+printnum2(n,n);
 return 0;
 }
 
