@@ -46,6 +46,18 @@ void trackback(int i ,int n) {
     cout<<i<<endl;
 }
 
+//to print n-1 using backtracking
+
+void trackbackk (int i, int n) {
+if(i<1) {
+
+    return;
+}
+
+cout<<i<<endl;
+trackbackk(i-1,n);
+}
+
 int main(){
 int n;
 cout<< "Enter the value of n - ";
@@ -53,7 +65,8 @@ cin >> n;
 // printName(1, n);
 // printnum(1,n);
 // printnum2(n,n);
-trackback(n,n);
+trackbackk(n,n);
+// trackback(n,n);
 return 0;
 }
 
