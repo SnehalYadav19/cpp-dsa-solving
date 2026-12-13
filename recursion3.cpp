@@ -25,12 +25,26 @@ int Addition2 (int n) {
     return (n  + Addition2(n-1));
 
 }
+
+//Factorial problem using recursion.
+
+int Fact (int n) {
+    if(n == 1) {
+        return 1;
+        
+    }
+    return (n  * Fact(n-1));
+
+}
+//Time  Complexity  o(n).
+//Space  Complexity  o(n).
+
 int main() {
     int n;
     cout<<"Give the value of n - ";
     cin>>n;
     // Addition(n,0);
-    Addition2(n);
-    cout<<Addition2(n)<<" ";
+    Fact(n);
+    cout<<Fact(n)<<" ";
     return 0;
 }
