@@ -29,12 +29,28 @@ void sPoin(int i,int arr[],int n ) {
     sPoin(i+1,arr,n);
 
 }
+// int main()  {
+//     int n;
+//     cin>>n;
+//     int arr[n];
+//     for(int i=0;i<n;i++) cin>>arr[i];
+//     sPoin(0,arr,n);
+//     for(int i=0;i<n;i++) cout<<arr[i]<<" ";
+// }
+//recursion checking for palindrom 
 
-int main()  {
-    int n;
-    cin>>n;
-    int arr[n];
-    for(int i=0;i<n;i++) cin>>arr[i];
-    sPoin(0,arr,n);
-    for(int i=0;i<n;i++) cout<<arr[i]<<" ";
+bool f(int i , string &s) {
+    if(i >= s.size() / 2) return true;
+    if(s[i]!= s[s.size()-i-1]) {
+        return false;
+    }
+    return f(i+1,s);
+}
+
+int main() {
+    int i;
+    string s= "laal";
+   cout << boolalpha << f(0, s);
+    return 0;
+
 }
