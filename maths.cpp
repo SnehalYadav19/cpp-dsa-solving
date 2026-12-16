@@ -2,6 +2,8 @@
 #include <math.h>
 using namespace std;
 
+//To count no of digits present in a number
+
 int ques1(int n)
 {
     int count = 0;
