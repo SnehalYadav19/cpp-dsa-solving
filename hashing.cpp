@@ -22,6 +22,7 @@ int main() {
 
 
         int q;
+        cout<<"Enter the no of digits"<<endl;
         cin>>q;
         while(q--) {
             int num;
