@@ -1,9 +1,14 @@
 #include <iostream>
+#include <string>
 using namespace std;
 
-// Fetching how many times a prticular num occurs in an array.
 
-int main() {
+// Fetching how many times a prticular num occurs in an array.
+//Time complexity for hashing will be O(Q * n) as it checks n times 
+// for 1 num so it will be checking Q number n times thats why it will be O(Q * n).
+// * arr[1e6] inside main  and arr[1e7] in the global scope
+
+/* int main() {
     int n;
     cout<<"enter the value of n - ";
     cin>>n;
@@ -12,15 +17,11 @@ int main() {
     for(int i=0;i<n;i++) {
         cin>>arr[i];
     }
-
     //pre computation
-
     int hash[13] = {0};
     for(int i=0; i<n; i++) {
         hash[arr[i]]+=1;
     }
-
-
         int q;
         cout<<"Enter the no of digits"<<endl;
         cin>>q;
@@ -30,10 +31,36 @@ int main() {
             cin>>num;
             cout<<hash[num]<<endl;
         }
-
         return 0;
+}*/
 
-    
-    
+//Lowercase character hashing 
+
+//In the case of a lowercase character, we will be taking an array size of 26, and in the case of both mixed uppercase and lowercase, we will be taking the array size 256.
+// In the case of lowercase, we have to do `character - a`, but in the case of both uppercase and lowercase, we do not have to subtract anything from the main array. 
+
+int main () {
+    string s;
+    cout<<"Enter the string -- "<<endl;
+    cin>>s;
+
+    //precompute
+
+    int hash[26] = {0};
+    for(int i=0 ; i<s.size();  i++) {
+        hash[s[i]-'a']++;
+    }
+
+    int q;
+    cout<<"Enter the no of characters -- " << endl;
+    cin>>q;
+    while(q--) {
+        char c;
+        cin>>c;
+        //fetch
+        cout<<hash[c-'a']<<endl;
+    }
+return 0;
+
 
 }
