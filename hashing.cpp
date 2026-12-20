@@ -1,5 +1,6 @@
 #include <iostream>
 #include <string>
+#include <map> 
 using namespace std;
 
 
@@ -38,8 +39,7 @@ using namespace std;
 
 //In the case of a lowercase character, we will be taking an array size of 26, and in the case of both mixed uppercase and lowercase, we will be taking the array size 256.
 // In the case of lowercase, we have to do `character - a`, but in the case of both uppercase and lowercase, we do not have to subtract anything from the main array. 
-
-int main () {
+/* int main () {
     string s;
     cout<<"Enter the string -- "<<endl;
     cin>>s;
@@ -63,4 +63,37 @@ int main () {
 return 0;
 
 
-}
+}*/
+
+
+int main() {
+    int n;
+     cout<<"Enter the numbers -- ";
+    cin>>n;
+    int arr[n];
+    for(int i =0;i<n;i++) {
+        cin>>arr[i];
+    }
+ 
+    //pre-compute 
+    map<int , int> mpp;
+    for(int i=0;i<n; i++) {
+        mpp[arr[i]]++;
+    }
+
+    //iterate in the map 
+    for( auto it : mpp) {
+        cout<< it.first <<" -> "<< it.second<< endl;
+    }
+
+    int q;
+    cin>>q;
+    while(q--) {
+        int numbers;
+        cin>>numbers;
+        //fetch
+        cout<<mpp[numbers]<<endl;
+    }
+
+    return 0;
+} 
