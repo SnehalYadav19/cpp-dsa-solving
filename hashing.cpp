@@ -97,3 +97,9 @@ int main() {
 
     return 0;
 } 
+// Now, when we have to store an array of size greater than 10^7, we will be using three methods:
+// 1. Division method
+// 2. Folding method
+// 3. Mid-square method
+
+//Now we'll be using `unordered_map`, as `unordered_map`, on storing, gives the best case of O(1), and in fetching, it gives the worst case of O(n), where n is the number of elements in the map.
