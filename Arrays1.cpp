@@ -43,7 +43,14 @@ int arr[n] ;
 for (int i =0 ; i<n; i++) {
     cin>> arr[i];
 }
-tow_sum(n,arr);
+
+vector<int> indexes = tow_sum(n, arr);
+
+if (indexes.empty()) {
+    cout << "No matching pair found\n";
+} else {
+    cout << "Indexes: " << indexes[0] << " and " << indexes[1] << '\n';
+}
 
 }
 
