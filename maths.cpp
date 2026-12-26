@@ -103,25 +103,36 @@ void prime(int n)
 }   
    
 
+// int main()
+//     {
+//         int n;
+//         cout << "enter the no of digits: ";
+//         cin >> n;
+//         int count = 0;
+
+//         for (int i = 1; i * i <= n; i++)
+//     {
+//         if (n % i == 0)
+//         {
+//             cout << i << " ";
+//             count++;
+//             if (i != n / i)
+//             {
+//                 count++;
+//             }
+//         }
+       
+//     }
+        
+//     }
+
 int main()
     {
         int n;
         cout << "enter the no of digits: ";
         cin >> n;
-        int count = 0;
+        ques1ii(n);
+        cout << ques1ii(n) << '\n';
 
-        for (int i = 1; i * i <= n; i++)
-    {
-        if (n % i == 0)
-        {
-            cout << i << " ";
-            count++;
-            if (i != n / i)
-            {
-                count++;
-            }
-        }
-       
-    }
-        
-    }
+
+}
