@@ -19,6 +19,20 @@ using namespace std;
 
  }
 
+ vector<int> tow_sum(int n ,int arr[]) {
+    int target; cout<<"Enter your target value sum";cin>> target;
+    for(int i=0; i < n;i++) {
+        for(int j = i+1;j<n;j++) {
+            if(arr[i]+arr[j] == target) {
+            return {i,j};
+            }
+        
+        }
+
+    }
+
+    return{};
+ }
 
 
 
@@ -29,6 +43,8 @@ int arr[n] ;
 for (int i =0 ; i<n; i++) {
     cin>> arr[i];
 }
-largest_Array(n,arr);
+tow_sum(n,arr);
 
 }
+
+
