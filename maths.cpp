@@ -131,8 +131,8 @@ int main()
         int n;
         cout << "enter the no of digits: ";
         cin >> n;
-        ques1ii(n);
-        cout << ques1ii(n) << '\n';
+        divisiors2(n);
+        // cout << divisiors2(n) << '\n';
 
 
 }
