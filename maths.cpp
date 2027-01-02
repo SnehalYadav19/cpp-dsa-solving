@@ -136,6 +136,3 @@ int main()
 
 
 }
-void function(){
-    
-}
